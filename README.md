@@ -1,56 +1,23 @@
 # Marcos Vinicius Vieira de Souza
 
-**Estudante de Engenharia de Software na UFR | Python | Git & GitHub | Backend em formação**  
+Estudo Engenharia de Software na Universidade Federal de Rondonópolis (UFR), com formação prevista para 2030. Busco meu primeiro estágio em desenvolvimento backend com Java.
 
-Sou graduando em Engenharia de Software na Universidade Federal de Rondonópolis (UFR) e estou direcionando meus estudos para o desenvolvimento backend.
+Concluí os estudos introdutórios de Java e programação orientada a objetos. Gosto de construir programas de terminal, testar casos de limite e entender por que uma regra funciona. Estudo PostgreSQL em paralelo e vou continuar em Java pela Maratona Java do DevDojo.
 
-Comecei por Portugol e depois avancei para Python para desenvolver minha lógica de programação e consolidar os fundamentos. Apliquei esses conhecimentos no Financial Ledger, uma aplicação pelo terminal para registrar receitas e despesas, consultar lançamentos e calcular saldo, com armazenamento em CSV.
+[LinkedIn](https://www.linkedin.com/in/marcosvs11) · Rondonópolis, MT
 
-Durante o desenvolvimento, pratiquei funções, módulos, validação de entradas e cálculos com Decimal. Também utilizei Git e GitHub para organizar as mudanças com branches e pull requests, documentei testes manuais e publiquei a primeira versão do projeto.
+## Projetos e prática
 
-## Projeto em destaque
+| Trabalho | O que você pode conferir |
+| --- | --- |
+| [Java · Simulador de luta](https://github.com/marcosvs11/java-fundamentos/tree/main/09-poo/ex04) | Ampliei um exercício do Curso em Vídeo com pontuação por rounds e encerramento quando a vantagem supera os rounds restantes. Se ainda houver chance de empate, a luta continua. [Como executar e outros exercícios de POO](https://github.com/marcosvs11/java-fundamentos/blob/main/09-poo/README.md). |
+| [Python · Financial Ledger](https://github.com/marcosvs11/financial-ledger/blob/main/README.pt-BR.md) | Desenvolvi uma aplicação de terminal para registrar receitas e despesas e consultar o saldo. Usei `Decimal` para cálculos monetários e CSV para preservar os lançamentos. [Verificações manuais de formatação](https://github.com/marcosvs11/financial-ledger/blob/main/TESTING.md). |
+| [PostgreSQL · Banco de personagens](https://github.com/marcosvs11/sql-e-banco-de-dados/tree/main/sql-basico/workshops/personagens-de-videogame) | Em uma oficina guiada da freeCodeCamp, pratiquei relacionamentos e consultas com `JOIN`. A pasta inclui o banco exportado e os comandos para restaurá-lo. |
 
-[Financial Ledger](https://github.com/marcosvs11/financial-ledger) | Aplicação em Python para registrar receitas e despesas, consultar lançamentos e calcular saldo, com persistência em CSV, validação de entradas e testes manuais documentados.
+## Trabalho acadêmico
 
-- Organização do código em funções e módulos.
+Participei do **Grupo 06** no projeto de Arquitetura e Organização de Computadores da UFR. A equipe documentou como a arquitetura Harvard separa os caminhos de instruções e dados, com diagramas e referências. [Consultar as entregas do grupo](https://github.com/marcosvs11/computer-architecture-evolution/tree/main/groups/group-06).
 
-- Validação de descrições, valores e opções do menu.
+## Percurso de estudos
 
-- Uso de Decimal para valores e cálculos monetários.
-
-- Formatação de valores e abreviação de descrições longas na consulta, preservando o texto completo no CSV.
-
-- Documentação em português e inglês e registro de dois testes manuais de formatação.
-
-[Código e instruções](https://github.com/marcosvs11/financial-ledger) · [Testes manuais](https://github.com/marcosvs11/financial-ledger/blob/main/TESTING.md)
-
-## Conhecimentos aplicados
-
-| Área | Prática atual |
-| ---  | --- |
-| Python | Lógica de programação, listas, dicionários, funções, módulos e tratamento de exceções. |
-| Arquivos e valores | Leitura e escrita de CSV e uso de Decimal. |
-| Versionamento | Git e GitHub com commits, branches, pull requests e publicação de versão.|
-| Documentação e verificação | README em Markdown e testes manuais documentados. |
-| Ambiente | Linux (Ubuntu). |
-
-## Foco atual
-
-- Iniciar os estudos de Java básico e programação orientada a objetos.
-- Aplicar a base construída com Portugol e Python no aprendizado de Java.
-- Continuar praticando lógica de programação e resolução de problemas.
-- Utilizar Git e GitHub para organizar meus estudos e projetos.
-- Buscar minha primeira oportunidade de estágio em Desenvolvimento de Software.
-
-## Estudos
-
-Concluí os Mundos 1, 2 e 3 de Python do Curso em Vídeo e apliquei esses fundamentos no Financial Ledger. Minha próxima etapa é estudar Java básico e programação orientada a objetos, mantendo a prática de lógica e versionamento.
-
-Outros repositórios que registram minha evolução:
-
-- [Python Fundamentos](https://github.com/marcosvs11/python-fundamentos): exercícios e estudos dos fundamentos de Python.
-- [Algoritmos e Lógica](https://github.com/marcosvs11/algoritmos-e-logica): exercícios e pequenos projetos em Portugol.
-
-Contato
-
-[LinkedIn](https://www.linkedin.com/in/marcosvs11)
+Comecei com [lógica em Portugol](https://github.com/marcosvs11/algoritmos-e-logica), pratiquei [fundamentos de Python](https://github.com/marcosvs11/python-fundamentos) e apliquei essa base no Financial Ledger. Hoje registro os [exercícios de Java por assunto](https://github.com/marcosvs11/java-fundamentos) para poder retomá-los, adaptar as soluções e explicar minhas escolhas.
