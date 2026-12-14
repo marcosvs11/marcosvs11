@@ -12,7 +12,7 @@ Concluí os estudos introdutórios de Java e programação orientada a objetos. 
 | --- | --- |
 | [Java · Simulador de luta](https://github.com/marcosvs11/java-fundamentos/tree/main/09-poo/ex04) | Ampliei um exercício do Curso em Vídeo com pontuação por rounds e encerramento quando a vantagem supera os rounds restantes. Se ainda houver chance de empate, a luta continua. [Como executar e outros exercícios de POO](https://github.com/marcosvs11/java-fundamentos/blob/main/09-poo/README.md). |
 | [Python · Financial Ledger](https://github.com/marcosvs11/financial-ledger/blob/main/README.pt-BR.md) | Desenvolvi uma aplicação de terminal para registrar receitas e despesas e consultar o saldo. Usei `Decimal` para cálculos monetários e CSV para preservar os lançamentos. [Verificações manuais de formatação](https://github.com/marcosvs11/financial-ledger/blob/main/TESTING.md). |
-| [PostgreSQL · Banco de personagens](https://github.com/marcosvs11/sql-e-banco-de-dados/tree/main/sql-basico/workshops/personagens-de-videogame) | Em uma oficina guiada da freeCodeCamp, pratiquei relacionamentos e consultas com `JOIN`. A pasta inclui o banco exportado e os comandos para restaurá-lo. |
+| [PostgreSQL · Corpos celestes](https://github.com/marcosvs11/sql-e-banco-de-dados/tree/main/sql-basico/projetos-de-certificacao/corpos-celestes) | No projeto de certificação da freeCodeCamp, modelei cinco tabelas. Usei `LEFT JOIN` para identificar os seis planetas sem luas cadastradas. [Consultas e prática guiada](https://github.com/marcosvs11/sql-e-banco-de-dados/blob/main/sql-basico/projetos-de-certificacao/corpos-celestes/queries.sql). |
 
 ## Trabalho acadêmico
 
